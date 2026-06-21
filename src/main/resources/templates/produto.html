@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Produto em Destaque</title>
+</head>
+<body>
+
+    <p>Nome: <span th:text="${nome}"></span></p>
+    <p>Preço: <span th:text="${preço}"></span></p>
+    <p>Quantidade: <span th:text="${quantidade}"></span></p>
+
+     <p>Valor total em estoque: R$ <span th:text="${total}"></span></p>
+
+    <p>Os dados acima foram enviados pelo Java através do Model.</p>
+   
+
+</body>
+</html>
